@@ -1,0 +1,242 @@
+[
+  {
+    "id": 1,
+    "name": "田中 太郎",
+    "department": "営業部",
+    "position": "部長",
+    "email": "tanaka@example.com",
+    "status": "在籍中"
+  },
+  {
+    "id": 2,
+    "name": "佐藤 花子",
+    "department": "人事部",
+    "position": "主任",
+    "email": "sato@example.com",
+    "status": "休暇中"
+  },
+  {
+    "id": 3,
+    "name": "鈴木 一郎",
+    "department": "開発部",
+    "position": "エンジニア",
+    "email": "suzuki@example.com",
+    "status": "在籍中"
+  },
+  {
+    "id": 4,
+    "name": "高橋 美咲",
+    "department": "総務部",
+    "position": "課長",
+    "email": "takahashi@example.com",
+    "status": "在籍中"
+  },
+  {
+    "id": 5,
+    "name": "伊藤 大輔",
+    "department": "開発部",
+    "position": "シニアエンジニア",
+    "email": "ito@example.com",
+    "status": "在籍中"
+  },
+  {
+    "id": 6,
+    "name": "山田 涼子",
+    "department": "企画部",
+    "position": "係長",
+    "email": "yamada@example.com",
+    "status": "休暇中"
+  },
+  {
+    "id": 7,
+    "name": "渡辺 健太",
+    "department": "営業部",
+    "position": "営業担当",
+    "email": "watanabe@example.com",
+    "status": "在籍中"
+  },
+  {
+    "id": 8,
+    "name": "中村 直子",
+    "department": "人事部",
+    "position": "担当",
+    "email": "nakamura@example.com",
+    "status": "在籍中"
+  },
+  {
+    "id": 9,
+    "name": "小林 隆",
+    "department": "開発部",
+    "position": "エンジニア",
+    "email": "kobayashi@example.com",
+    "status": "離職"
+  },
+  {
+    "id": 10,
+    "name": "加藤 しおり",
+    "department": "総務部",
+    "position": "主任",
+    "email": "kato@example.com",
+    "status": "在籍中"
+  },
+  {
+    "id": 11,
+    "name": "吉田 祐介",
+    "department": "営業部",
+    "position": "チームリーダー",
+    "email": "yoshida@example.com",
+    "status": "在籍中"
+  },
+  {
+    "id": 12,
+    "name": "松本 由香",
+    "department": "企画部",
+    "position": "主任",
+    "email": "matsumoto@example.com",
+    "status": "休暇中"
+  },
+  {
+    "id": 13,
+    "name": "井上 誠",
+    "department": "開発部",
+    "position": "エンジニア",
+    "email": "inoue@example.com",
+    "status": "在籍中"
+  },
+  {
+    "id": 14,
+    "name": "森田 亜美",
+    "department": "人事部",
+    "position": "課長",
+    "email": "morita@example.com",
+    "status": "在籍中"
+  },
+  {
+    "id": 15,
+    "name": "前田 翔太",
+    "department": "営業部",
+    "position": "営業担当",
+    "email": "maeda@example.com",
+    "status": "在籍中"
+  },
+  {
+    "id": 16,
+    "name": "石井 優子",
+    "department": "総務部",
+    "position": "担当",
+    "email": "ishii@example.com",
+    "status": "休暇中"
+  },
+  {
+    "id": 17,
+    "name": "大森 智也",
+    "department": "開発部",
+    "position": "エンジニア",
+    "email": "omori@example.com",
+    "status": "在籍中"
+  },
+  {
+    "id": 18,
+    "name": "藤田 玲奈",
+    "department": "企画部",
+    "position": "担当",
+    "email": "fujita@example.com",
+    "status": "在籍中"
+  },
+  {
+    "id": 19,
+    "name": "金子 直人",
+    "department": "営業部",
+    "position": "部長",
+    "email": "kaneko@example.com",
+    "status": "在籍中"
+  },
+  {
+    "id": 20,
+    "name": "長谷川 彩",
+    "department": "人事部",
+    "position": "主任",
+    "email": "hasegawa@example.com",
+    "status": "休暇中"
+  },
+  {
+    "id": 21,
+    "name": "安藤 健一",
+    "department": "開発部",
+    "position": "エンジニア",
+    "email": "ando@example.com",
+    "status": "在籍中"
+  },
+  {
+    "id": 22,
+    "name": "山口 真由",
+    "department": "総務部",
+    "position": "主任",
+    "email": "yamaguchi@example.com",
+    "status": "在籍中"
+  },
+  {
+    "id": 23,
+    "name": "池田 大地",
+    "department": "営業部",
+    "position": "営業担当",
+    "email": "ikeda@example.com",
+    "status": "離職"
+  },
+  {
+    "id": 24,
+    "name": "西村 朋子",
+    "department": "企画部",
+    "position": "主任",
+    "email": "nishimura@example.com",
+    "status": "在籍中"
+  },
+  {
+    "id": 25,
+    "name": "岡田 駿",
+    "department": "開発部",
+    "position": "シニアエンジニア",
+    "email": "okada@example.com",
+    "status": "在籍中"
+  },
+  {
+    "id": 26,
+    "name": "林 さくら",
+    "department": "人事部",
+    "position": "担当",
+    "email": "hayashi@example.com",
+    "status": "休暇中"
+  },
+  {
+    "id": 27,
+    "name": "木村 陽菜",
+    "department": "総務部",
+    "position": "課長",
+    "email": "kimura@example.com",
+    "status": "在籍中"
+  },
+  {
+    "id": 28,
+    "name": "斎藤 大介",
+    "department": "営業部",
+    "position": "営業担当",
+    "email": "saito@example.com",
+    "status": "在籍中"
+  },
+  {
+    "id": 29,
+    "name": "今井 千夏",
+    "department": "企画部",
+    "position": "主任",
+    "email": "imai@example.com",
+    "status": "休暇中"
+  },
+  {
+    "id": 30,
+    "name": "福田 優太",
+    "department": "開発部",
+    "position": "エンジニア",
+    "email": "fukuda@example.com",
+    "status": "在籍中"
+  }
+]
